@@ -13,6 +13,6 @@ Users are able to:
 # Architecture and Technologies
 The project utilizes the following technologies:
 * `Javascript` for updating the visuals based on the selected charts
-* `CanvasJS` for data visualization
+* `D3` for data visualization
 * `Webpack` for bundling JS files
 
